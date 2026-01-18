@@ -1,0 +1,30 @@
+commit 10c802320ba06b57c267c1bf9fc72ed7c185768c
+Merge: 4c82c16 54ab16e
+Author: VisalAyse <s33431@pjwstk.edu.pl>
+Date:   Sun Jan 18 21:40:22 2026 +0100
+
+    Resolve merge conflict
+
+commit 54ab16eafb1ed2f062fda6c2f49efe5bac24ff6a
+Author: VisalAyse <s33431@pjwstk.edu.pl>
+Date:   Sun Jan 18 21:37:46 2026 +0100
+
+    Update file1 on feature branch
+
+commit 4c82c16af6e39f2fe360ac8953601950ef51212b
+Author: VisalAyse <s33431@pjwstk.edu.pl>
+Date:   Sun Jan 18 21:37:31 2026 +0100
+
+    Update file1 on main
+
+commit 7dde576954b6d31d9b4b41a84d36570891d9d75b
+Author: VisalAyse <s33431@pjwstk.edu.pl>
+Date:   Sun Jan 18 21:37:00 2026 +0100
+
+    Add second file
+
+commit 1769e2d835b4dd8131bfa5676a4ae7962fc686a4
+Author: VisalAyse <s33431@pjwstk.edu.pl>
+Date:   Sun Jan 18 21:36:04 2026 +0100
+
+    Add first file
